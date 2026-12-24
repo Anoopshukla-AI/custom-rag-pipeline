@@ -26,3 +26,7 @@ node_modules/
 
 # Test / Personal PDFs
 *.pdf
+
+# Binaries & Man pages
+*.exe
+man/
